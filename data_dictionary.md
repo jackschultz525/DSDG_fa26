@@ -1,5 +1,6 @@
-# Data Dictionary for Chicago_Traffic_4_Days_Compact_clean
+# Data Dictionary for the Cleaned Data
 
+## Chicago_Traffic_4_Days_Compact_clean
 | Column | Meaning |
 | --- | --- |
 | TIME | The time the measurement was made, with date and current time in military time |
