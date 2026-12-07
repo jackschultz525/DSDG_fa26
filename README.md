@@ -16,11 +16,11 @@ It was found that only 13 of the 30 analyzed street segments are at their slowes
 
 | File | Description |
 | --- | --- |
-| slides | A folder comprising of the pdf and pptx files of the presentation used for this project. Analysis findings are located here. |
-| Chicago_Traffic_4_Days_Compact.csv | The csv file of the raw data. |
-| Chicago_Traffic_4_Dats_Compact_clean.csv | The csv file of the cleaned data, as explained above. |
+| clean_data | The csv files of the cleaned data. |
+| raw_data | The csv files of the raw data. |
+| slides | The pdf and pptx files of the presentation used for this project. Analysis findings are located here. |
 | README.md | This file. |
-| data-dictionary.md | A Markdown file explaining what each column of the clean dataset contains. |
+| data-dictionary.md | A Markdown file explaining what each column of the cleaned datasets contain. |
 
 
 More data for the years 2018 to 2023 is located at https://data.cityofchicago.org/Transportation/Chicago-Traffic-Tracker-Historical-Congestion-Esti/sxs8-h27x/about_data.
